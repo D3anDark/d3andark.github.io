@@ -173,6 +173,8 @@ export const copy = {
 			site: 'unisic.app',
 			source: 'Source on GitHub',
 			galleryLabel: 'Exposure log',
+			prev: 'Previous screenshot',
+			next: 'Next screenshot',
 			gallery: [
 				'Capture: annotate before the shot',
 				'Editor: polish every capture',
@@ -371,6 +373,8 @@ export const copy = {
 			site: 'unisic.app',
 			source: 'Kod na GitHubie',
 			galleryLabel: 'Dziennik ekspozycji',
+			prev: 'Poprzedni zrzut',
+			next: 'Następny zrzut',
 			gallery: [
 				'Zrzut: adnotacje przed zrobieniem zrzutu',
 				'Edytor: dopracuj każdy zrzut',

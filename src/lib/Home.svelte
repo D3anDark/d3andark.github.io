@@ -76,6 +76,31 @@
 	let section = $state(0);
 	let menu = $state(false);
 	let copied = $state(false);
+	let filmEl;
+	let filmStart = $state(true);
+	let filmEnd = $state(false);
+
+	function filmEdges() {
+		filmStart = filmEl.scrollLeft <= 1;
+		filmEnd = filmEl.scrollLeft + filmEl.clientWidth >= filmEl.scrollWidth - 1;
+	}
+
+	/** Width changes move the end, so the buttons follow resizes as well as scrolling. */
+	function filmWatch(el) {
+		filmEl = el;
+		const ro = new ResizeObserver(filmEdges);
+		ro.observe(el);
+		return () => ro.disconnect();
+	}
+
+	function filmStep(dir) {
+		const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+		// Distance from the snap line to each shot; step to the nearest one on the chosen side.
+		const x0 = filmEl.getBoundingClientRect().left + (parseFloat(getComputedStyle(filmEl).scrollPaddingLeft) || 0);
+		const d = [...filmEl.children].map((li) => li.getBoundingClientRect().left - x0);
+		const left = dir > 0 ? d.find((x) => x > 1) : d.findLast((x) => x < -1);
+		if (left !== undefined) filmEl.scrollBy({ left, behavior: smooth ? 'smooth' : 'auto' });
+	}
 	let peek = $state(null);
 	let px = $state(0);
 	let py = $state(0);
@@ -343,7 +368,7 @@
 		</div>
 
 		<h3 class="minor" data-reveal {@attach reveal}>{t.unisic.galleryLabel}</h3>
-		<ul class="film">
+		<ul class="film" onscroll={filmEdges} {@attach filmWatch}>
 			{#each gallery as g, i (g.src)}
 				<li>
 					<figure>
@@ -353,6 +378,14 @@
 				</li>
 			{/each}
 		</ul>
+		<div class="film-nav">
+			<button type="button" aria-label={t.unisic.prev} disabled={filmStart} onclick={() => filmStep(-1)}>
+				<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+			</button>
+			<button type="button" aria-label={t.unisic.next} disabled={filmEnd} onclick={() => filmStep(1)}>
+				<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+			</button>
+		</div>
 	</section>
 
 	<section id="tuni" class="sec wrap product" data-sec>
@@ -1388,6 +1421,45 @@
 
 	.film figure {
 		margin: 0;
+	}
+
+	.film-nav {
+		display: flex;
+		gap: 8px;
+		margin-top: 8px;
+	}
+
+	.film-nav button {
+		display: grid;
+		place-items: center;
+		width: 44px;
+		height: 44px;
+		padding: 0;
+		color: var(--ink);
+		background: none;
+		border: 1px solid var(--line-2);
+		border-radius: 999px;
+		cursor: pointer;
+		transition:
+			border-color 0.2s,
+			opacity 0.2s;
+	}
+
+	.film-nav button:hover:not(:disabled) {
+		border-color: var(--accent-ink);
+	}
+
+	.film-nav button:disabled {
+		opacity: 0.35;
+		cursor: default;
+	}
+
+	.film-nav svg {
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
 	}
 
 	.film img {
