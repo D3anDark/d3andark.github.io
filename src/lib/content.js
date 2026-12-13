@@ -40,7 +40,7 @@ export const games = ['Portal', 'Papers, Please', 'Stardew Valley', 'Overwatch',
 /** Order matches copy.unisic.gallery. */
 export const gallery = [
 	{ src: '/images/unisic-capture.webp', w: 1060, h: 700 },
-	{ src: '/images/unisic-editor.webp', w: 1095, h: 1048 },
+	{ src: '/images/unisic-editor.webp', w: 1721, h: 788 },
 	{ src: '/images/unisic-record.webp', w: 1060, h: 700 },
 	{ src: '/images/unisic-edit.webp', w: 1060, h: 700 },
 	{ src: '/images/unisic-history.webp', w: 1060, h: 700 }
