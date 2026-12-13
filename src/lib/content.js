@@ -57,7 +57,7 @@ export const bench = [
 
 /** Order matches copy.moons.items. */
 export const moons = [
-	{ name: 'Unisend', tags: 'Rust · GPUI · Android', href: 'https://github.com/unisic/unisend' },
+	{ name: 'Unisend', tags: 'Rust · GPUI · Android', href: 'https://send.unisic.app/' },
 	{ name: 'uniscript', tags: 'Python · Textual', href: 'https://github.com/unisic/uniscript' },
 	{ name: 'unisic-kit', tags: 'C++ · QML', href: 'https://github.com/unisic/unisic-kit' }
 ];
