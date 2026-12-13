@@ -264,7 +264,7 @@ export const copy = {
 		horizon: {
 			label: 'Event horizon',
 			title: 'Past this point, nothing escapes.',
-			body: 'Messages included, so I’ll answer. Discord is fastest; everything below works.',
+			body: 'Messages included, so I’ll answer, and quickly. Pick any channel below.',
 			channels: ['Direct message', 'My Discord server', 'Email', 'GitHub'],
 			lensed: 'EVENT HORIZON',
 			footer: 'Built with Svelte and a few hundred lines of general relativity. Katowice, Poland.'
@@ -462,7 +462,7 @@ export const copy = {
 		horizon: {
 			label: 'Horyzont zdarzeń',
 			title: 'Za tą granicą nic nie ucieka.',
-			body: 'Wiadomości też nie, więc odpiszę. Najszybciej na Discordzie, ale każdy kanał poniżej działa.',
+			body: 'Wiadomości też nie, więc odpiszę, i to szybko. Wybierz dowolny kanał poniżej.',
 			channels: ['Wiadomość prywatna', 'Mój serwer na Discordzie', 'E-mail', 'GitHub'],
 			lensed: 'HORYZONT ZDARZEŃ',
 			footer: 'Zbudowane w Svelte i kilkuset linijkach ogólnej teorii względności. Katowice.'
