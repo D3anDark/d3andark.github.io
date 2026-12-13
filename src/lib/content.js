@@ -58,7 +58,8 @@ export const bench = [
 /** Order matches copy.moons.items. */
 export const moons = [
 	{ name: 'uniscript', tags: 'Python · Textual', href: 'https://github.com/unisic/uniscript' },
-	{ name: 'unisic-kit', tags: 'C++ · QML', href: 'https://github.com/unisic/unisic-kit' }
+	{ name: 'unisic-kit', tags: 'C++ · QML', href: 'https://github.com/unisic/unisic-kit' },
+	{ name: 'Unisend', tags: 'Rust · GPUI · Android', href: 'https://github.com/unisic/unisend' }
 ];
 
 /** Order matches copy.belt.items. */
@@ -227,7 +228,8 @@ export const copy = {
 			label: 'Rest of the Unisic system',
 			items: [
 				'Post-install Linux setup from the terminal. Detects the distro, package manager and hardware, offers only the tasks that fit, and prints the exact commands before you confirm.',
-				'The C++ and QML foundation Unisic is built on.'
+				'The C++ and QML foundation Unisic is built on.',
+				'A privacy-first Matrix chat client for Android and the Linux desktop. With a Beeper account, WhatsApp, Signal, Messenger, Telegram and more land in one inbox.'
 			]
 		},
 		belt: {
@@ -427,7 +429,8 @@ export const copy = {
 			label: 'Reszta układu Unisic',
 			items: [
 				'Konfiguracja Linuksa po instalacji, z terminala. Wykrywa dystrybucję, menedżer pakietów i sprzęt, proponuje tylko pasujące zadania i pokazuje dokładne polecenia, zanim potwierdzisz.',
-				'Fundament C++ i QML, na którym stoi Unisic.'
+				'Fundament C++ i QML, na którym stoi Unisic.',
+				'Klient czatu Matrix dla Androida i linuksowego pulpitu, z prywatnością na pierwszym miejscu. Z kontem Beeper WhatsApp, Signal, Messenger, Telegram i inne trafiają do jednej skrzynki.'
 			]
 		},
 		belt: {
