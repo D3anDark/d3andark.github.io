@@ -28,7 +28,7 @@ export const stack = [
 ];
 
 export const setup = [
-	['OS', 'Fedora 44 · KDE Plasma'],
+	['OS', 'Fedora · KDE Plasma'],
 	['CPU', 'Intel Core i5-13400F'],
 	['GPU', 'NVIDIA RTX 4060 Ti 8 GB'],
 	['RAM', '32 GB DDR4'],
@@ -99,7 +99,7 @@ export const copy = {
 				['Position', 'Katowice, Poland'],
 				['First light', 'Around age 10'],
 				['Spectrum', 'HTML · CSS · JS · Python · C# · SQL, now C++ · QML · Rust · Dart'],
-				['Home system', 'Fedora 44 · KDE Plasma']
+				['Home system', 'Fedora · KDE Plasma']
 			],
 			body: [
 				'First lines of code at around ten, out of plain curiosity. It never wore off. The web came first, then Python, C# and SQL. Today most of my hours go into C++ and QML for Unisic, and Rust for Tuni.',
@@ -299,7 +299,7 @@ export const copy = {
 				['Położenie', 'Katowice'],
 				['Pierwsze światło', 'Około 10 lat'],
 				['Widmo', 'HTML · CSS · JS · Python · C# · SQL, dziś C++ · QML · Rust · Dart'],
-				['Układ domowy', 'Fedora 44 · KDE Plasma']
+				['Układ domowy', 'Fedora · KDE Plasma']
 			],
 			body: [
 				'Pierwsze linijki kodu napisałem mając około dziesięciu lat, z czystej ciekawości. Nie przeszło. Najpierw web, potem Python, C# i SQL. Dziś większość godzin idzie w C++ i QML (Unisic) oraz w Rusta (Tuni).',
