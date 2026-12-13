@@ -64,7 +64,7 @@ export const moons = [
 /** Order matches copy.belt.items. */
 export const belt = [
 	{ name: 'DexSearch', year: 2026, tags: 'Kotlin · Android · PWA', href: 'https://deandark.me/dexsearch/' },
-	{ name: 'piotrowiczfilip.pl', year: 2026, tags: 'Svelte · Rust · VPS', href: 'https://piotrowiczfilip.pl/' },
+	{ name: 'Piotrowicz', year: 2026, tags: 'Svelte · Rust', href: 'https://piotrowiczfilip.pl/' },
 	{ name: 'Bingo', year: 2025, tags: 'Svelte · TypeScript', href: 'https://deandark.me/Bingo/', img: '/images/bingo.webp' },
 	{ name: 'Space', year: 2024, tags: 'JavaScript', href: 'https://deandark.me/space', img: '/images/space.webp' },
 	{ name: 'Netykieta', year: 2024, tags: 'HTML · PL', href: 'https://netykieta.vercel.app', img: '/images/netykieta.webp' },
@@ -76,7 +76,7 @@ export const copy = {
 		meta: {
 			title: 'DeanDark · open-source software for Linux',
 			description:
-				'DeanDark, a developer from Katowice building open-source tools for Linux and EduNote, study notes for a tablet and the computer: Unisic, Tuni, EduNote and a belt of smaller projects.'
+				'DeanDark, a developer from Katowice building open-source tools for Linux and EduNote, study notes for every device: Unisic, Tuni, EduNote and a belt of smaller projects.'
 		},
 		skip: 'Skip to content',
 		menu: 'Menu',
@@ -86,7 +86,7 @@ export const copy = {
 		hud: { distance: 'distance', dilation: 'time dilation' },
 		hero: {
 			kicker: 'Developer · Katowice, Poland',
-			lead: 'I write open-source software for Linux: a screenshot tool that keeps going after the shot, a terminal that remembers your whole workspace. Also study notes for a tablet with a stylus, and smaller things in between.',
+			lead: 'I write open-source software for Linux: a screenshot tool that keeps going after the shot, a terminal that remembers your whole workspace. Also study notes for every device, and smaller things in between.',
 			cue: 'Scroll to fall in',
 			note: 'A Schwarzschild black hole, ray-traced live in your browser. The name sits behind it; the light goes around.'
 		},
@@ -127,7 +127,7 @@ export const copy = {
 			items: [
 				['Unisic', 'Shipping features and chasing edge cases along the whole capture-to-share path on Wayland.'],
 				['Tuni', 'A native terminal workspace in Rust and GTK4: panes, projects, git and SSH in one window.'],
-				['EduNote', 'Study notes in Flutter on four systems: lecture recording, step-by-step math and an AI assistant called Echo.'],
+				['EduNote', 'Study notes in Flutter on every platform: lecture recording, step-by-step math and an AI assistant called Echo.'],
 				['C++ & QML', 'Going deeper into native desktop work: performance, architecture, interfaces that feel right.'],
 				['Horyzont Zdarzeń', 'Keeping the community alive and answering whoever runs into my code.']
 			]
@@ -206,9 +206,9 @@ export const copy = {
 		},
 		edunote: {
 			label: 'Second star',
-			meta: 'Flutter · Android · Linux · Windows · macOS',
-			tagline: 'Study notes for a tablet with a stylus and for the computer.',
-			body: 'Handwriting and typed text on the same A4 pages, Markdown shown as you type, a PDF reader beside the note, flashcards with spaced repetition and an AI assistant with your own key. Notes stay on your device: no account, no cloud copy. Version 1.4, around 67 thousand lines of Dart.',
+			meta: 'Dart · Flutter',
+			tagline: 'Study notes on every device: phone, tablet with a stylus, computer.',
+			body: 'Handwriting and typed text on the same A4 pages, Markdown shown as you type, a PDF reader beside the note, flashcards with spaced repetition and an AI assistant with your own key. Notes stay on your device: no account, no cloud copy. Written in Dart and Flutter.',
 			alt: 'EduNote: a handwritten lecture note about motion graphs on an A4 page, with subjects in the sidebar',
 			features: [
 				'Pen, highlighter, eraser and lasso on plain, lined, squared or dotted paper. A held stroke straightens into a line, ellipse or rectangle.',
@@ -234,7 +234,7 @@ export const copy = {
 			sub: 'Side projects across the years, from first websites to native apps.',
 			items: [
 				'Offline Pokédex and team builder: every Pokémon, form, move and item from Gen 1 to 9, Smogon sets and Showdown export. Native on Android, an installable web app on iPhone, four languages.',
-				'A website for a client: roadside assistance, firewood and a guarded car park near Grudziądz. Svelte 5 with a Rust server and an admin panel for the content, self-hosted on a VPS.',
+				'A website for a client: roadside assistance, firewood and a guarded car park near Grudziądz. Svelte 5 with a Rust server and an admin panel for the content.',
 				'Bingo boards for parties, streams and meetings. Play solo or with friends in a room behind an invite code, with a streamer mode that keeps the code off the screen.',
 				'A drifting space background with quotes about space and life that change over time.',
 				'The rules of the internet, written up in Polish.',
@@ -274,7 +274,7 @@ export const copy = {
 		meta: {
 			title: 'DeanDark · otwarte oprogramowanie dla Linuksa',
 			description:
-				'DeanDark, programista z Katowic, który tworzy otwarte narzędzia dla Linuksa i EduNote, notatki do nauki na tablet i komputer: Unisic, Tuni, EduNote i pas mniejszych projektów.'
+				'DeanDark, programista z Katowic, który tworzy otwarte narzędzia dla Linuksa i EduNote, notatki do nauki na każde urządzenie: Unisic, Tuni, EduNote i pas mniejszych projektów.'
 		},
 		skip: 'Przejdź do treści',
 		menu: 'Menu',
@@ -284,7 +284,7 @@ export const copy = {
 		hud: { distance: 'odległość', dilation: 'dylatacja czasu' },
 		hero: {
 			kicker: 'Programista · Katowice',
-			lead: 'Piszę otwarte oprogramowanie dla Linuksa: narzędzie do zrzutów ekranu, które nie kończy pracy na zrzucie, terminal, który pamięta całą przestrzeń roboczą. Do tego notatki do nauki na tablet z rysikiem i mniejsze rzeczy pomiędzy.',
+			lead: 'Piszę otwarte oprogramowanie dla Linuksa: narzędzie do zrzutów ekranu, które nie kończy pracy na zrzucie, terminal, który pamięta całą przestrzeń roboczą. Do tego notatki do nauki na każde urządzenie i mniejsze rzeczy pomiędzy.',
 			cue: 'Przewiń, żeby wpaść',
 			note: 'Czarna dziura Schwarzschilda liczona na żywo w twojej przeglądarce. Napis leży za nią, a światło go obchodzi.'
 		},
@@ -325,7 +325,7 @@ export const copy = {
 			items: [
 				['Unisic', 'Nowe funkcje i polowanie na przypadki brzegowe na całej drodze od zrzutu do udostępnienia na Waylandzie.'],
 				['Tuni', 'Natywna przestrzeń robocza w terminalu, w Ruście i GTK4: panele, projekty, git i SSH w jednym oknie.'],
-				['EduNote', 'Notatki do nauki we Flutterze na czterech systemach: nagrywanie wykładów, matematyka krok po kroku i asystent AI Echo.'],
+				['EduNote', 'Notatki do nauki we Flutterze na każdą platformę: nagrywanie wykładów, matematyka krok po kroku i asystent AI Echo.'],
 				['C++ i QML', 'Głębiej w natywny desktop: wydajność, architektura, interfejsy, które dobrze leżą w dłoni.'],
 				['Horyzont Zdarzeń', 'Utrzymuję społeczność przy życiu i odpowiadam każdemu, kto trafi na mój kod.']
 			]
@@ -404,9 +404,9 @@ export const copy = {
 		},
 		edunote: {
 			label: 'Druga gwiazda',
-			meta: 'Flutter · Android · Linux · Windows · macOS',
-			tagline: 'Notatki do nauki na tablet z rysikiem i na komputer.',
-			body: 'Pismo odręczne i tekst na tych samych stronach A4, Markdown widoczny od razu przy pisaniu, czytnik PDF obok notatki, fiszki z powtórkami rozłożonymi w czasie i asystent AI na własnym kluczu. Notatki zostają na urządzeniu: bez konta i bez kopii w chmurze. Wersja 1.4, około 67 tysięcy linijek w Darcie.',
+			meta: 'Dart · Flutter',
+			tagline: 'Notatki do nauki na każdym urządzeniu: telefon, tablet z rysikiem, komputer.',
+			body: 'Pismo odręczne i tekst na tych samych stronach A4, Markdown widoczny od razu przy pisaniu, czytnik PDF obok notatki, fiszki z powtórkami rozłożonymi w czasie i asystent AI na własnym kluczu. Notatki zostają na urządzeniu: bez konta i bez kopii w chmurze. Napisane w Darcie i Flutterze.',
 			alt: 'EduNote: odręczna notatka z wykładu o wykresach ruchu na stronie A4, z przedmiotami na pasku bocznym',
 			features: [
 				'Pióro, zakreślacz, gumka i lasso na papierze czystym, w linie, w kratkę lub w kropki. Przytrzymana kreska prostuje się w linię, elipsę albo prostokąt.',
@@ -432,7 +432,7 @@ export const copy = {
 			sub: 'Poboczne projekty z różnych lat, od pierwszych stron po natywne aplikacje.',
 			items: [
 				'Pokédex i kreator drużyn bez internetu: każdy Pokémon, forma, ruch i przedmiot z generacji 1 do 9, zestawy ze Smogona i eksport do Showdowna. Natywnie na Androidzie, jako instalowana aplikacja webowa na iPhonie, w czterech językach.',
-				'Strona dla klienta: pomoc drogowa, drewno opałowe i parking strzeżony pod Grudziądzem. Svelte 5 z serwerem w Ruście i panelem do edycji treści, na własnym VPS.',
+				'Strona dla klienta: pomoc drogowa, drewno opałowe i parking strzeżony pod Grudziądzem. Svelte 5 z serwerem w Ruście i panelem do edycji treści.',
 				'Plansze bingo na imprezy, streamy i spotkania. Gra solo albo ze znajomymi w pokoju na kod zaproszenia, z trybem streamera, który chowa kod przed widzami.',
 				'Dryfujące kosmiczne tło z cytatami o kosmosie i życiu, które co jakiś czas się zmieniają.',
 				'Zasady netykiety spisane po polsku.',
