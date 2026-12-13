@@ -5,7 +5,7 @@ export { steam };
 
 export const links = {
 	discord: 'https://discord.com/users/328161853211541506',
-	server: 'https://discord.gg/hzd',
+	server: 'https://discord.com/servers/horyzont-zdarzen-848564450498707457',
 	email: 'mailto:contact@deandark.me',
 	github: 'https://github.com/D3anDark',
 	steam: 'https://steamcommunity.com/id/DeanDark/',

@@ -61,7 +61,7 @@
 	const channels = $derived(
 		[
 			[links.discord, 'Discord'],
-			[links.server, 'discord.gg/hzd'],
+			[links.server, 'Horyzont Zdarzeń'],
 			[links.email, 'contact@deandark.me'],
 			[links.github, 'github.com/D3anDark']
 		].map(([href, handle], i) => ({ href, handle, label: t.horizon.channels[i] }))

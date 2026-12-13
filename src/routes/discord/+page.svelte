@@ -33,7 +33,7 @@
 </svelte:head>
 
 <main>
-	<a href={links.server}>discord.gg/hzd</a>
+	<a href={links.server}>Horyzont Zdarzeń</a>
 </main>
 
 <style>
