@@ -58,12 +58,12 @@ export const bench = [
 /** Order matches copy.moons.items. */
 export const moons = [
 	{ name: 'uniscript', tags: 'Python · Textual', href: 'https://github.com/unisic/uniscript' },
-	{ name: 'unisic-kit', tags: 'C++ · QML', href: 'https://github.com/unisic/unisic-kit' },
-	{ name: 'Unisend', tags: 'Rust · GPUI · Android', href: 'https://github.com/unisic/unisend' }
+	{ name: 'unisic-kit', tags: 'C++ · QML', href: 'https://github.com/unisic/unisic-kit' }
 ];
 
 /** Order matches copy.belt.items. */
 export const belt = [
+	{ name: 'Unisend', year: 2026, tags: 'Rust · GPUI · Android', href: 'https://github.com/unisic/unisend' },
 	{ name: 'DexSearch', year: 2026, tags: 'Kotlin · Android · PWA', href: 'https://deandark.me/dexsearch/' },
 	{ name: 'Piotrowicz', year: 2026, tags: 'Svelte · Rust', href: 'https://piotrowiczfilip.pl/' },
 	{ name: 'Bingo', year: 2025, tags: 'Svelte · TypeScript', href: 'https://deandark.me/Bingo/', img: '/images/bingo.webp' },
@@ -228,8 +228,7 @@ export const copy = {
 			label: 'Rest of the Unisic system',
 			items: [
 				'Post-install Linux setup from the terminal. Detects the distro, package manager and hardware, offers only the tasks that fit, and prints the exact commands before you confirm.',
-				'The C++ and QML foundation Unisic is built on.',
-				'A privacy-first Matrix chat client for Android and the Linux desktop. With a Beeper account, WhatsApp, Signal, Messenger, Telegram and more land in one inbox.'
+				'The C++ and QML foundation Unisic is built on.'
 			]
 		},
 		belt: {
@@ -237,6 +236,7 @@ export const copy = {
 			title: 'Smaller bodies, still in orbit',
 			sub: 'Side projects across the years, from first websites to native apps.',
 			items: [
+				'A Matrix chat client I made for myself and anyone else on Matrix, for Android and the Linux desktop. With a Beeper account, WhatsApp, Signal, Messenger and Telegram land in one inbox.',
 				'Offline Pokédex and team builder: every Pokémon, form, move and item from Gen 1 to 9, Smogon sets and Showdown export. Native on Android, an installable web app on iPhone, four languages.',
 				'A website for a client: roadside assistance, firewood and a guarded car park near Grudziądz. Svelte 5 with a Rust server and an admin panel for the content.',
 				'Bingo boards for parties, streams and meetings. Play solo or with friends in a room behind an invite code, with a streamer mode that keeps the code off the screen.',
@@ -429,8 +429,7 @@ export const copy = {
 			label: 'Reszta układu Unisic',
 			items: [
 				'Konfiguracja Linuksa po instalacji, z terminala. Wykrywa dystrybucję, menedżer pakietów i sprzęt, proponuje tylko pasujące zadania i pokazuje dokładne polecenia, zanim potwierdzisz.',
-				'Fundament C++ i QML, na którym stoi Unisic.',
-				'Klient czatu Matrix dla Androida i linuksowego pulpitu, z prywatnością na pierwszym miejscu. Z kontem Beeper WhatsApp, Signal, Messenger, Telegram i inne trafiają do jednej skrzynki.'
+				'Fundament C++ i QML, na którym stoi Unisic.'
 			]
 		},
 		belt: {
@@ -438,6 +437,7 @@ export const copy = {
 			title: 'Mniejsze ciała, wciąż na orbicie',
 			sub: 'Poboczne projekty z różnych lat, od pierwszych stron po natywne aplikacje.',
 			items: [
+				'Klient czatu Matrix, który zrobiłem dla siebie i dla innych użytkowników Matriksa, na Androida i linuksowy pulpit. Z kontem Beeper WhatsApp, Signal, Messenger i Telegram trafiają do jednej skrzynki.',
 				'Pokédex i kreator drużyn bez internetu: każdy Pokémon, forma, ruch i przedmiot z generacji 1 do 9, zestawy ze Smogona i eksport do Showdowna. Natywnie na Androidzie, jako instalowana aplikacja webowa na iPhonie, w czterech językach.',
 				'Strona dla klienta: pomoc drogowa, drewno opałowe i parking strzeżony pod Grudziądzem. Svelte 5 z serwerem w Ruście i panelem do edycji treści.',
 				'Plansze bingo na imprezy, streamy i spotkania. Gra solo albo ze znajomymi w pokoju na kod zaproszenia, z trybem streamera, który chowa kod przed widzami.',
