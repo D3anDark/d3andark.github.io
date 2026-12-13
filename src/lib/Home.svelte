@@ -31,6 +31,7 @@
 			content: [
 				`**[Unisic](${links.unisic})** · ${en.unisic.tagline}`,
 				`**[Tuni](${links.tuni})** · ${en.tuni.tagline}`,
+				`**[EduNote](${links.edunote})** · ${en.edunote.tagline}`,
 				`-# ${en.belt.title}: ${belt.map((b) => b.name).join(', ')}`
 			].join('\n')
 		},
@@ -51,6 +52,7 @@
 		['system', t.system.label],
 		['unisic', 'Unisic'],
 		['tuni', 'Tuni'],
+		['edunote', 'EduNote'],
 		['belt', t.belt.label],
 		['station', t.station.label],
 		['trajectory', t.trajectory.label],
@@ -418,9 +420,39 @@
 		</div>
 	</section>
 
+	<section id="edunote" class="sec wrap product" data-sec>
+		<header class="prod" data-reveal {@attach reveal}>
+			<img src="/images/edunote.svg" alt="" width="72" height="72" />
+			<div>
+				{@render label('06', t.edunote.label)}
+				<h2>EduNote</h2>
+				<p class="meta">{t.edunote.meta}</p>
+			</div>
+		</header>
+		<p class="tagline" data-reveal {@attach reveal}>{t.edunote.tagline}</p>
+		<p class="body" data-reveal {@attach reveal}>{t.edunote.body}</p>
+
+		<figure class="shot" data-reveal {@attach reveal}>
+			<img src="/images/edunote.webp" width="1600" height="900" alt={t.edunote.alt} loading="lazy" decoding="async" />
+		</figure>
+
+		<ul class="ticks">
+			{#each t.edunote.features as f, i (i)}
+				<li data-reveal style:--i={i % 3} {@attach reveal}>{f}</li>
+			{/each}
+		</ul>
+
+		<div class="tuni-foot" data-reveal {@attach reveal}>
+			<p class="links">
+				<a class="btn primary" href={links.edunote}>{t.edunote.site}</a>
+				<a class="btn" href={links.edunoteDownload}>{t.edunote.download}</a>
+			</p>
+		</div>
+	</section>
+
 	<section id="belt" class="sec wrap" data-sec>
 		<header class="head" data-reveal {@attach reveal}>
-			{@render label('06', t.belt.label)}
+			{@render label('07', t.belt.label)}
 			<h2>{t.belt.title}</h2>
 			<p class="sub">{t.belt.sub}</p>
 		</header>
@@ -451,7 +483,7 @@
 
 	<section id="station" class="sec wrap" data-sec>
 		<header class="head" data-reveal {@attach reveal}>
-			{@render label('07', t.station.label)}
+			{@render label('08', t.station.label)}
 			<h2>{t.station.title}</h2>
 		</header>
 		<div class="station">
@@ -480,7 +512,7 @@
 
 	<section id="trajectory" class="sec wrap" data-sec>
 		<header class="head" data-reveal {@attach reveal}>
-			{@render label('08', t.trajectory.label)}
+			{@render label('09', t.trajectory.label)}
 			<h2>{t.trajectory.title}</h2>
 		</header>
 		<ol class="traj">
@@ -496,7 +528,7 @@
 
 	<section id="horizon" class="horizon" bind:this={horizonEl} data-sec>
 		<div class="wrap horizon-in">
-			{@render label('09', t.horizon.label)}
+			{@render label('10', t.horizon.label)}
 			<h2>{t.horizon.title}</h2>
 			<p class="sub">{t.horizon.body}</p>
 			<ul class="channels">

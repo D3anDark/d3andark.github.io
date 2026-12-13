@@ -12,7 +12,9 @@ export const links = {
 	unisic: 'https://unisic.app',
 	unisicSource: 'https://github.com/unisic/unisic',
 	tuni: 'https://tuni.unisic.app',
-	tuniSource: 'https://github.com/unisic/tuni'
+	tuniSource: 'https://github.com/unisic/tuni',
+	edunote: 'https://deandark.me/EduNote/',
+	edunoteDownload: 'https://github.com/D3anDark/edunote-releases/releases/latest'
 };
 
 export const install = ['curl -fsSL https://unisic.app/install.sh | bash'];
@@ -20,8 +22,8 @@ export const install = ['curl -fsSL https://unisic.app/install.sh | bash'];
 /** Inner ring first. Labels live in the copy. */
 export const stack = [
 	['Linux', 'Wayland', 'Git', 'CMake', 'PipeWire'],
-	['Qt 6', 'QML', 'GTK4', 'libadwaita', 'React', 'Vercel'],
-	['C++', 'Rust', 'Python', 'Kotlin', 'JavaScript', 'C#', 'SQL', 'HTML & CSS'],
+	['Qt 6', 'QML', 'GTK4', 'libadwaita', 'Flutter', 'Svelte', 'React', 'Vercel'],
+	['C++', 'Rust', 'Dart', 'Python', 'Kotlin', 'JavaScript', 'C#', 'SQL', 'HTML & CSS'],
 	['Self-hosting', 'Linux servers', 'Docker', 'Reverse proxies', 'systemd']
 ];
 
@@ -62,7 +64,7 @@ export const moons = [
 /** Order matches copy.belt.items. */
 export const belt = [
 	{ name: 'DexSearch', year: 2026, tags: 'Kotlin · Android · PWA', href: 'https://deandark.me/dexsearch/' },
-	{ name: 'EduNote', year: 2026, tags: 'Tablet · Desktop', href: 'https://github.com/D3anDark/edunote-releases' },
+	{ name: 'piotrowiczfilip.pl', year: 2026, tags: 'Svelte · Rust · VPS', href: 'https://piotrowiczfilip.pl/' },
 	{ name: 'Bingo', year: 2025, tags: 'Svelte · TypeScript', href: 'https://deandark.me/Bingo/', img: '/images/bingo.webp' },
 	{ name: 'Space', year: 2024, tags: 'JavaScript', href: 'https://deandark.me/space', img: '/images/space.webp' },
 	{ name: 'Netykieta', year: 2024, tags: 'HTML · PL', href: 'https://netykieta.vercel.app', img: '/images/netykieta.webp' },
@@ -74,17 +76,17 @@ export const copy = {
 		meta: {
 			title: 'DeanDark · open-source software for Linux',
 			description:
-				'DeanDark, a developer from Katowice building open-source tools for Linux: Unisic, Tuni and a belt of smaller projects.'
+				'DeanDark, a developer from Katowice building open-source tools for Linux and EduNote, study notes for a tablet and the computer: Unisic, Tuni, EduNote and a belt of smaller projects.'
 		},
 		skip: 'Skip to content',
 		menu: 'Menu',
 		close: 'Close',
 		langLabel: 'Change language',
-		nav: { signature: 'Signature', system: 'System', unisic: 'Unisic', tuni: 'Tuni', belt: 'Belt', horizon: 'Contact' },
+		nav: { signature: 'Signature', system: 'System', unisic: 'Unisic', tuni: 'Tuni', edunote: 'EduNote', belt: 'Belt', horizon: 'Contact' },
 		hud: { distance: 'distance', dilation: 'time dilation' },
 		hero: {
 			kicker: 'Developer · Katowice, Poland',
-			lead: 'I write open-source software for Linux: a screenshot tool that keeps going after the shot, a terminal that remembers your whole workspace, and smaller things in between.',
+			lead: 'I write open-source software for Linux: a screenshot tool that keeps going after the shot, a terminal that remembers your whole workspace. Also study notes for a tablet with a stylus, and smaller things in between.',
 			cue: 'Scroll to fall in',
 			note: 'A Schwarzschild black hole, ray-traced live in your browser. The name sits behind it; the light goes around.'
 		},
@@ -96,7 +98,7 @@ export const copy = {
 				['Class', 'Developer, Linux-native'],
 				['Position', 'Katowice, Poland'],
 				['First light', 'Around age 10'],
-				['Spectrum', 'HTML · CSS · JS · Python · C# · SQL, now C++ · QML · Rust'],
+				['Spectrum', 'HTML · CSS · JS · Python · C# · SQL, now C++ · QML · Rust · Dart'],
 				['Home system', 'Fedora 44 · KDE Plasma']
 			],
 			body: [
@@ -113,8 +115,8 @@ export const copy = {
 			],
 			stats: [
 				['~10', 'age at the first line of code'],
-				['8', 'languages in orbit'],
-				['2', 'flagships: Unisic and Tuni'],
+				['9', 'languages in orbit'],
+				['3', 'flagships: Unisic, Tuni and EduNote'],
 				['∞', 'still left to learn']
 			]
 		},
@@ -125,6 +127,7 @@ export const copy = {
 			items: [
 				['Unisic', 'Shipping features and chasing edge cases along the whole capture-to-share path on Wayland.'],
 				['Tuni', 'A native terminal workspace in Rust and GTK4: panes, projects, git and SSH in one window.'],
+				['EduNote', 'Study notes in Flutter on four systems: lecture recording, step-by-step math and an AI assistant called Echo.'],
 				['C++ & QML', 'Going deeper into native desktop work: performance, architecture, interfaces that feel right.'],
 				['Horyzont Zdarzeń', 'Keeping the community alive and answering whoever runs into my code.']
 			]
@@ -201,6 +204,23 @@ export const copy = {
 			site: 'tuni.unisic.app',
 			source: 'Source on GitHub'
 		},
+		edunote: {
+			label: 'Second star',
+			meta: 'Flutter · Android · Linux · Windows · macOS',
+			tagline: 'Study notes for a tablet with a stylus and for the computer.',
+			body: 'Handwriting and typed text on the same A4 pages, Markdown shown as you type, a PDF reader beside the note, flashcards with spaced repetition and an AI assistant with your own key. Notes stay on your device: no account, no cloud copy. Version 1.4, around 67 thousand lines of Dart.',
+			alt: 'EduNote: a handwritten lecture note about motion graphs on an A4 page, with subjects in the sidebar',
+			features: [
+				'Pen, highlighter, eraser and lasso on plain, lined, squared or dotted paper. A held stroke straightens into a line, ellipse or rectangle.',
+				'Markdown with LaTeX formulas, tables edited in place, a presentation mode and a reading view.',
+				'A PDF reader beside the note: highlights in six colors, quotes that link to the page, and built-in OCR for scans.',
+				'Flashcards from question :: answer lines and {{cloze}} gaps, tasks with due dates, every highlight in one list.',
+				'Echo, the AI assistant: summaries, flashcards and quizzes from the note, on Gemini, Claude or a local model.',
+				'Lecture recording with an offline transcript on Android, and step-by-step solving of equations without the internet.'
+			],
+			site: 'deandark.me/EduNote',
+			download: 'Download'
+		},
 		moons: {
 			label: 'Rest of the Unisic system',
 			items: [
@@ -214,7 +234,7 @@ export const copy = {
 			sub: 'Side projects across the years, from first websites to native apps.',
 			items: [
 				'Offline Pokédex and team builder: every Pokémon, form, move and item from Gen 1 to 9, Smogon sets and Showdown export. Native on Android, an installable web app on iPhone, four languages.',
-				'Study notes for a stylus tablet and the computer: handwriting on A4 pages, live Markdown, a PDF beside the note, flashcards and an AI assistant.',
+				'A website for a client: roadside assistance, firewood and a guarded car park near Grudziądz. Svelte 5 with a Rust server and an admin panel for the content, self-hosted on a VPS.',
 				'Bingo boards for parties, streams and meetings. Play solo or with friends in a room behind an invite code, with a streamer mode that keeps the code off the screen.',
 				'A drifting space background with quotes about space and life that change over time.',
 				'The rules of the internet, written up in Polish.',
@@ -238,7 +258,7 @@ export const copy = {
 				['T+1', 'The web years', 'HTML, CSS and JavaScript, then Python, C# and SQL. Small sites and side projects to learn how the pieces fit.'],
 				['T+2', 'Ground crew', 'Joined the support team of the StartIT Discord bot. Learned patience, people, and how to explain things clearly.'],
 				['T+3', 'Leaving Windows', 'Hopped across distros until Fedora stuck. Picked up the UNIX philosophy; the terminal became home.'],
-				['T+now', 'Today', 'Unisic, Tuni, and the next thing already on the launch pad.']
+				['T+now', 'Today', 'Unisic, Tuni, EduNote, and the next thing already on the launch pad.']
 			]
 		},
 		horizon: {
@@ -254,17 +274,17 @@ export const copy = {
 		meta: {
 			title: 'DeanDark · otwarte oprogramowanie dla Linuksa',
 			description:
-				'DeanDark, programista z Katowic, który tworzy otwarte narzędzia dla Linuksa: Unisic, Tuni i pas mniejszych projektów.'
+				'DeanDark, programista z Katowic, który tworzy otwarte narzędzia dla Linuksa i EduNote, notatki do nauki na tablet i komputer: Unisic, Tuni, EduNote i pas mniejszych projektów.'
 		},
 		skip: 'Przejdź do treści',
 		menu: 'Menu',
 		close: 'Zamknij',
 		langLabel: 'Zmień język',
-		nav: { signature: 'Sygnatura', system: 'Układ', unisic: 'Unisic', tuni: 'Tuni', belt: 'Pas', horizon: 'Kontakt' },
+		nav: { signature: 'Sygnatura', system: 'Układ', unisic: 'Unisic', tuni: 'Tuni', edunote: 'EduNote', belt: 'Pas', horizon: 'Kontakt' },
 		hud: { distance: 'odległość', dilation: 'dylatacja czasu' },
 		hero: {
 			kicker: 'Programista · Katowice',
-			lead: 'Piszę otwarte oprogramowanie dla Linuksa: narzędzie do zrzutów ekranu, które nie kończy pracy na zrzucie, terminal, który pamięta całą przestrzeń roboczą, i mniejsze rzeczy pomiędzy.',
+			lead: 'Piszę otwarte oprogramowanie dla Linuksa: narzędzie do zrzutów ekranu, które nie kończy pracy na zrzucie, terminal, który pamięta całą przestrzeń roboczą. Do tego notatki do nauki na tablet z rysikiem i mniejsze rzeczy pomiędzy.',
 			cue: 'Przewiń, żeby wpaść',
 			note: 'Czarna dziura Schwarzschilda liczona na żywo w twojej przeglądarce. Napis leży za nią, a światło go obchodzi.'
 		},
@@ -276,7 +296,7 @@ export const copy = {
 				['Klasa', 'Programista, natywnie linuksowy'],
 				['Położenie', 'Katowice'],
 				['Pierwsze światło', 'Około 10 lat'],
-				['Widmo', 'HTML · CSS · JS · Python · C# · SQL, dziś C++ · QML · Rust'],
+				['Widmo', 'HTML · CSS · JS · Python · C# · SQL, dziś C++ · QML · Rust · Dart'],
 				['Układ domowy', 'Fedora 44 · KDE Plasma']
 			],
 			body: [
@@ -293,8 +313,8 @@ export const copy = {
 			],
 			stats: [
 				['~10', 'lat przy pierwszej linijce kodu'],
-				['8', 'języków na orbicie'],
-				['2', 'okręty flagowe: Unisic i Tuni'],
+				['9', 'języków na orbicie'],
+				['3', 'okręty flagowe: Unisic, Tuni i EduNote'],
 				['∞', 'wciąż do nauczenia']
 			]
 		},
@@ -305,6 +325,7 @@ export const copy = {
 			items: [
 				['Unisic', 'Nowe funkcje i polowanie na przypadki brzegowe na całej drodze od zrzutu do udostępnienia na Waylandzie.'],
 				['Tuni', 'Natywna przestrzeń robocza w terminalu, w Ruście i GTK4: panele, projekty, git i SSH w jednym oknie.'],
+				['EduNote', 'Notatki do nauki we Flutterze na czterech systemach: nagrywanie wykładów, matematyka krok po kroku i asystent AI Echo.'],
 				['C++ i QML', 'Głębiej w natywny desktop: wydajność, architektura, interfejsy, które dobrze leżą w dłoni.'],
 				['Horyzont Zdarzeń', 'Utrzymuję społeczność przy życiu i odpowiadam każdemu, kto trafi na mój kod.']
 			]
@@ -381,6 +402,23 @@ export const copy = {
 			site: 'tuni.unisic.app',
 			source: 'Kod na GitHubie'
 		},
+		edunote: {
+			label: 'Druga gwiazda',
+			meta: 'Flutter · Android · Linux · Windows · macOS',
+			tagline: 'Notatki do nauki na tablet z rysikiem i na komputer.',
+			body: 'Pismo odręczne i tekst na tych samych stronach A4, Markdown widoczny od razu przy pisaniu, czytnik PDF obok notatki, fiszki z powtórkami rozłożonymi w czasie i asystent AI na własnym kluczu. Notatki zostają na urządzeniu: bez konta i bez kopii w chmurze. Wersja 1.4, około 67 tysięcy linijek w Darcie.',
+			alt: 'EduNote: odręczna notatka z wykładu o wykresach ruchu na stronie A4, z przedmiotami na pasku bocznym',
+			features: [
+				'Pióro, zakreślacz, gumka i lasso na papierze czystym, w linie, w kratkę lub w kropki. Przytrzymana kreska prostuje się w linię, elipsę albo prostokąt.',
+				'Markdown ze wzorami LaTeX, tabele edytowane na miejscu, tryb prezentacji i tryb czytania.',
+				'Czytnik PDF obok notatki: zakreślenia w sześciu kolorach, cytaty z linkiem do strony i wbudowany OCR do skanów.',
+				'Fiszki z linii pytanie :: odpowiedź i luk {{cloze}}, zadania z terminami, wszystkie zakreślenia na jednej liście.',
+				'Echo, asystent AI: streszczenia, fiszki i quizy z notatki, na Gemini, Claude albo modelu lokalnym.',
+				'Nagrywanie wykładów z transkrypcją bez internetu na Androidzie i rozwiązywanie równań krok po kroku, też bez internetu.'
+			],
+			site: 'deandark.me/EduNote',
+			download: 'Pobierz'
+		},
 		moons: {
 			label: 'Reszta układu Unisic',
 			items: [
@@ -394,7 +432,7 @@ export const copy = {
 			sub: 'Poboczne projekty z różnych lat, od pierwszych stron po natywne aplikacje.',
 			items: [
 				'Pokédex i kreator drużyn bez internetu: każdy Pokémon, forma, ruch i przedmiot z generacji 1 do 9, zestawy ze Smogona i eksport do Showdowna. Natywnie na Androidzie, jako instalowana aplikacja webowa na iPhonie, w czterech językach.',
-				'Notatki do nauki na tablet z rysikiem i komputer: pismo odręczne na stronach A4, Markdown na żywo, PDF obok notatki, fiszki i asystent AI.',
+				'Strona dla klienta: pomoc drogowa, drewno opałowe i parking strzeżony pod Grudziądzem. Svelte 5 z serwerem w Ruście i panelem do edycji treści, na własnym VPS.',
 				'Plansze bingo na imprezy, streamy i spotkania. Gra solo albo ze znajomymi w pokoju na kod zaproszenia, z trybem streamera, który chowa kod przed widzami.',
 				'Dryfujące kosmiczne tło z cytatami o kosmosie i życiu, które co jakiś czas się zmieniają.',
 				'Zasady netykiety spisane po polsku.',
@@ -418,7 +456,7 @@ export const copy = {
 				['T+1', 'Lata webowe', 'HTML, CSS i JavaScript, potem Python, C# i SQL. Małe strony i poboczne projekty, żeby zrozumieć, jak to wszystko się składa.'],
 				['T+2', 'Obsługa naziemna', 'Dołączyłem do zespołu wsparcia bota StartIT na Discordzie. Nauczyłem się cierpliwości, ludzi i jasnego tłumaczenia.'],
 				['T+3', 'Ucieczka z Windowsa', 'Skakałem po dystrybucjach, aż została Fedora. Złapałem filozofię UNIX-a, a terminal stał się domem.'],
-				['T+teraz', 'Dziś', 'Unisic, Tuni i następna rzecz już na płycie startowej.']
+				['T+teraz', 'Dziś', 'Unisic, Tuni, EduNote i następna rzecz już na płycie startowej.']
 			]
 		},
 		horizon: {
