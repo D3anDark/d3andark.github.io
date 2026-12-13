@@ -57,9 +57,9 @@ export const bench = [
 
 /** Order matches copy.moons.items. */
 export const moons = [
+	{ name: 'Unisend', tags: 'Rust · GPUI · Android', href: 'https://github.com/unisic/unisend' },
 	{ name: 'uniscript', tags: 'Python · Textual', href: 'https://github.com/unisic/uniscript' },
-	{ name: 'unisic-kit', tags: 'C++ · QML', href: 'https://github.com/unisic/unisic-kit' },
-	{ name: 'Unisend', tags: 'Rust · GPUI · Android', href: 'https://github.com/unisic/unisend' }
+	{ name: 'unisic-kit', tags: 'C++ · QML', href: 'https://github.com/unisic/unisic-kit' }
 ];
 
 /** Order matches copy.belt.items. */
@@ -227,9 +227,9 @@ export const copy = {
 		moons: {
 			label: 'Rest of the Unisic system',
 			items: [
+				'A Matrix chat client I made for myself and anyone else on Matrix, for Android and the Linux desktop. With a Beeper account, WhatsApp, Signal, Messenger and Telegram land in one inbox.',
 				'Post-install Linux setup from the terminal. Detects the distro, package manager and hardware, offers only the tasks that fit, and prints the exact commands before you confirm.',
-				'The C++ and QML foundation Unisic is built on.',
-				'A Matrix chat client I made for myself and anyone else on Matrix, for Android and the Linux desktop. With a Beeper account, WhatsApp, Signal, Messenger and Telegram land in one inbox.'
+				'The C++ and QML foundation Unisic is built on.'
 			]
 		},
 		belt: {
@@ -428,9 +428,9 @@ export const copy = {
 		moons: {
 			label: 'Reszta układu Unisic',
 			items: [
+				'Klient czatu Matrix, który zrobiłem dla siebie i dla innych użytkowników Matriksa, na Androida i linuksowy pulpit. Z kontem Beeper WhatsApp, Signal, Messenger i Telegram trafiają do jednej skrzynki.',
 				'Konfiguracja Linuksa po instalacji, z terminala. Wykrywa dystrybucję, menedżer pakietów i sprzęt, proponuje tylko pasujące zadania i pokazuje dokładne polecenia, zanim potwierdzisz.',
-				'Fundament C++ i QML, na którym stoi Unisic.',
-				'Klient czatu Matrix, który zrobiłem dla siebie i dla innych użytkowników Matriksa, na Androida i linuksowy pulpit. Z kontem Beeper WhatsApp, Signal, Messenger i Telegram trafiają do jednej skrzynki.'
+				'Fundament C++ i QML, na którym stoi Unisic.'
 			]
 		},
 		belt: {
